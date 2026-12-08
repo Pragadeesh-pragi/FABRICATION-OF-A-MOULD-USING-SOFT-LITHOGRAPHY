@@ -38,10 +38,11 @@ A typical PDMS microfluidic device is bonded to glass or another substrate to en
 7.	Complete the observation table and review questions.
 
 ## Observation / study record
-<img width="845" height="300" alt="image" src="https://github.com/user-attachments/assets/0eba6ab2-02b6-4897-8724-a9679a4e60a2" />
+<img width="1696" height="607" alt="image" src="https://github.com/user-attachments/assets/a11f0ea9-dbfd-46ca-8cd6-15329cbe4b2d" />
 
 ## Output to be attached
-A labelled process-flow diagram or a set of stage-wise images showing master mould, PDMS mixing/degassing, casting, curing, demoulding, port punching, bonding and flow testing.
+<img width="1068" height="615" alt="image" src="https://github.com/user-attachments/assets/8f8a49bc-2fea-4ed9-b6f1-2307a94ba0a7" />
+
 
 ## Result
 The principle and process sequence of PDMS soft lithography were studied, and the nominal geometry and key fabrication stages of a straight microfluidic channel were documented.
